@@ -1,4 +1,4 @@
-##VEXLO
+VEXLO
 
 
 🌌 WELCOME TO VEXLOVR! 🦍
