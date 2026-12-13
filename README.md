@@ -1,4 +1,7 @@
-#🌌 WELCOME TO VEXLOVR! 🦍
+#VEXLO
+
+
+🌌 WELCOME TO VEXLOVR! 🦍
 
 Do you remember Gilla VR? Well this is Vexlo! this is the non AI version and better version of it! It has Multiplayer, Gamemodes, and Monsters who are actually scary
 
